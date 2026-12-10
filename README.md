@@ -1,5 +1,9 @@
 # rosbot-xl-autonomy
 
+> [!IMPORTANT]
+> **Autonomy (navigation & mapping) is now included in the [`rosbot` snap](https://snapcraft.io/rosbot).**
+> This repository is no longer the recommended way to run autonomy on ROSbot XL.
+
 Autonomous navigation & mapping for ROSbot XL with a web user interface powered by Foxglove. Works over the Internet thanks to Husarnet VPN
 
 [![autonomy-result](https://img.youtube.com/vi/QfRPXRir434/0.jpg)](https://www.youtube.com/watch?v=QfRPXRir434)
